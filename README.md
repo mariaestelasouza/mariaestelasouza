@@ -4,13 +4,13 @@ I’m a software engineer based in Sydney, Australia. I work across the stack, w
 
 ## What I’m building
 
-I’m currently the sole software engineer at **Ash Passive Fire Solutions**. Day to day, I build and maintain internal tools that help our teams spend less time on manual work, from automating inspection reports to integrating platforms like Procore and Uptick.
+I’m currently the sole software engineer at **Ash Passive Fire Solutions**. Day to day, I build and maintain internal tools that automate inspection reporting, connect business systems, and reduce manual work.
 
-One of the tools I built brings inspection data and photos into one place so the team can review them and generate reports. It saves an estimated **800+ hours of manual work per year**. I also built a local data mirror in PostgreSQL that reduced page load times from **around three minutes to milliseconds**.
+One of the tools I built brings inspection data and photos together so our teams can review them and generate reports in one place. I also redesigned how the platform retrieves data, making it much faster to load.
 
 ## Featured Projects
 
-Want to see what I’ve built? Check out [my portfolio](https://mecls1.web.app/) for a quick overview of my projects, what each one does, and the technologies I used.
+Want to see what I’ve built? Check out [my portfolio]([https://mecls1.web.app/](https://mecls-portfolio.web.app/)) for a quick overview of my projects, what each one does, and the technologies I used.
 
 ## Tech I work with
 
