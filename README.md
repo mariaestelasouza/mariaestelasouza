@@ -10,7 +10,7 @@ One of the tools I built brings inspection data and photos together so our teams
 
 ## Featured Projects
 
-Want to see what I’ve built? Check out [my portfolio][https://mecls1.web.app/](https://mecls-portfolio.web.app/) for a quick overview of my projects, what each one does, and the technologies I used.
+Want to see what I’ve built? Check out [my portfolio](https://mecls-portfolio.web.app/) for a quick overview of my projects, what each one does, and the technologies I used.
 
 ## Tech I work with
 
